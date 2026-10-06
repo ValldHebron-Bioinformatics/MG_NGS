@@ -1,0 +1,4 @@
+READS/
+*.fastq
+*.fastq.gz
+OUTPUT/
