@@ -2,7 +2,7 @@
 This **Bash-based** pipeline is intended for **antimicrobial resistance** analysis and **molecular typing** of _Mycoplasma genitalium_ samples from NGS FASTQ files. The mission of this project is to integrate both resistance and sequence typing into one **single workflow**, to obtain all necessary data for _M. genitalium_ epidemiological surveillance. Therefore, it is designed to perform sequence analysis of _gyrA_, _gyrB_, _mgpB_ _parC_, _parE_, _rplD_, _rplV_ and _rrl_ amplicons. 
 
 ## Software
-The bioinformatic tools listed below are used within the pipeline:
+The main bioinformatic tools used within the pipeline are listed below:
 - Trimmomatic v0.39
 - FastQC v0.12.1
 - MultiQC v1.28
@@ -11,6 +11,7 @@ The bioinformatic tools listed below are used within the pipeline:
 - BEDtools v2.31
 - BCFtools v1.21
 - iVar v1.4.4
+- blast v2.17.0
 
 All necessary tools are provided within the conda environment provided. 
 
