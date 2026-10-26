@@ -198,5 +198,3 @@ dependencies:
   - zlib=1.3.2
   - zstandard=0.23.0
   - zstd=1.5.7
-
-prefix: "/home/amoreno/micromamba/envs/mg_ngs"
