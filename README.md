@@ -26,10 +26,10 @@ conda env create -f environment.yml
 conda acativate mg_ngs
 ```
 ### 3. Prepare input data
-The pipeline supports FASTQ files with .fastq or .fastq.gz extensions generated through Illumina MiSeq sequencing. A path to the folder containing the reads should be provided as the first argument.
+The pipeline supports FASTQ files with .fastq or .fastq.gz extensions generated through Illumina MiSeq sequencing. Input folder must contain all FASTQ files. 
 
 ## 🚀Run
-The run can be performed by typing on the command line the following command: 
+The run can be performed by typing the following command on the command line: 
 ```bash
 bash pipeline.sh --input <INPUT_FOLDER> --output <OUTPUT_FOLDER>
 ```
