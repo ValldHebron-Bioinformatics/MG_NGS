@@ -31,7 +31,7 @@ The pipeline supports FASTQ files with .fastq or .fastq.gz extensions generated 
 ## 🚀Run
 The run can be performed by typing on the command line the following command: 
 ```bash
-bash pipeline.sh <PROJECT_FOLDER>
+bash pipeline.sh --input <INPUT_FOLDER> --output <OUTPUT_FOLDER>
 ```
 ## Citation
 A research article about this workflow is currently in progress. In the meantime, please cite this GitHub repository. 
